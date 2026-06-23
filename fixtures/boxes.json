@@ -1,0 +1,74 @@
+[
+  {
+    "model": "shipping.box",
+    "pk": 1,
+    "fields": {
+      "name": "Flat Mailer",
+      "internal_length": "30.00",
+      "internal_width": "20.00",
+      "internal_height": "2.00",
+      "maximum_weight_capacity": "2.00",
+      "cost": "1.00"
+    }
+  },
+  {
+    "model": "shipping.box",
+    "pk": 2,
+    "fields": {
+      "name": "Small Box",
+      "internal_length": "15.00",
+      "internal_width": "15.00",
+      "internal_height": "15.00",
+      "maximum_weight_capacity": "5.00",
+      "cost": "1.50"
+    }
+  },
+  {
+    "model": "shipping.box",
+    "pk": 3,
+    "fields": {
+      "name": "Medium Box",
+      "internal_length": "30.00",
+      "internal_width": "30.00",
+      "internal_height": "30.00",
+      "maximum_weight_capacity": "15.00",
+      "cost": "3.00"
+    }
+  },
+  {
+    "model": "shipping.box",
+    "pk": 4,
+    "fields": {
+      "name": "Premium Heavy Duty Box",
+      "internal_length": "30.00",
+      "internal_width": "30.00",
+      "internal_height": "30.00",
+      "maximum_weight_capacity": "35.00",
+      "cost": "4.50"
+    }
+  },
+  {
+    "model": "shipping.box",
+    "pk": 5,
+    "fields": {
+      "name": "Large Box",
+      "internal_length": "50.00",
+      "internal_width": "50.00",
+      "internal_height": "50.00",
+      "maximum_weight_capacity": "30.00",
+      "cost": "5.00"
+    }
+  },
+  {
+    "model": "shipping.box",
+    "pk": 6,
+    "fields": {
+      "name": "Extra Large Heavy Duty Box",
+      "internal_length": "80.00",
+      "internal_width": "60.00",
+      "internal_height": "50.00",
+      "maximum_weight_capacity": "50.00",
+      "cost": "10.00"
+    }
+  }
+]
